@@ -2,6 +2,16 @@
 
 All notable changes to Garage Quote Agent. Versions follow [docs/versioning.md](docs/versioning.md).
 
+## [0.2.1] - 2026-12-08
+
+### Added
+- Screenshots of all six workflows in [docs/screenshots/workflows](docs/screenshots/workflows/README.md).
+
+### Changed
+- The screenshots folder lists what is there instead of a list of screenshots still to take.
+
+Workflows are unchanged.
+
 ## [0.2.0] - 2026-11-22
 
 ### Changed
